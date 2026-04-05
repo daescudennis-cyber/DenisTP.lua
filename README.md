@@ -1,0 +1,2 @@
+# DenisTP.lua
+DenisTP20%
